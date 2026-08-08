@@ -108,21 +108,22 @@ const DISEASE_SECTIONS = [
       },
       {
         id: "tibial",
-        title: "Tibial Plateau",
+        title: "Distal Femoral Fracture",
         subtitle: "Fracture in knee",
         image:
           "https://res.cloudinary.com/dk2novgh2/image/upload/v1774185680/Anterior_oeekrs.jpg",
         wireframe:
           "https://res.cloudinary.com/dk2novgh2/image/upload/v1774185681/anteriorwireframe_siiubu.jpg",
         category: "Fractures",
-        location: "Knee",
-        type: "Tibial Plateau Fracture",
+        location: "Thigh Bone (Femur)",
+        type: "Distal Femoral Fracture",
         description:
-          "Tibial plateau fracture involves the upper surface of the tibia at the knee joint.",
+          "A Distal Femoral Fracture is a serious injury involving a break in the lower part of the femur near the knee joint. It can be caused by high-impact trauma, falls, or weakened bones and can be identified through X-rays and advanced imaging techniques.",
         prevention:
-          "Wear knee protection during sports. Avoid high impact activities.",
-        tips: "Immediate immobilization required. Surgery may be needed.",
-      },
+          "Use protective gear during high-risk activities. Strengthen leg and core muscles. Maintain good bone health and use proper footwear to reduce the risk of falls.",
+        tips:
+          "Avoid putting weight on the injured leg. Immobilize the leg and apply ice to reduce swelling. Seek immediate medical attention for proper evaluation and treatment.",
+      }, ,
       {
         id: "calvic",
         title: "Calvic Fracture",
@@ -130,31 +131,34 @@ const DISEASE_SECTIONS = [
         image:
           "https://res.cloudinary.com/dk2novgh2/image/upload/v1774185684/calvic_oqvr5f.png",
         wireframe:
-          "https://res.cloudinary.com/dk2novgh2/image/upload/v1774185681/Abdominalwireframe_jwtunq.jpg",
+          "https://res.cloudinary.com/dk2novgh2/image/upload/v1786190403/1bb905c2-d323-4a17-8630-19074f8ce6b4_lyh1pv.jpg",
         category: "Fractures",
-        location: "Collarbone",
+        location: "Collarbone (Clavicle)",
         type: "Clavicle Fracture",
         description:
-          "A clavicle fracture is a break in the collarbone, one of the main bones connecting the arm to the body.",
-        prevention: "Use shoulder padding in contact sports. Avoid falls.",
-        tips: "Arm sling needed. Recovery takes 6-8 weeks.",
+          "A Clavicle Fracture is a common injury involving a break in the collarbone. It can occur due to falls, sports injuries, or direct impact to the shoulder and can be identified through X-rays and other imaging techniques.",
+        prevention:
+          "Use protective gear during sports and high-risk activities. Improve balance and coordination to prevent falls. Maintain good bone health through proper nutrition and regular exercise.",
+        tips:
+          "Support and immobilize the injured arm. Apply ice to reduce pain and swelling. Avoid moving or lifting with the affected arm and seek medical attention for proper evaluation.",
       },
       {
         id: "femur",
-        title: "Femur Fracture",
-        subtitle: "Fracture in thigh bone",
+        title: "Tibial Fracture",
+        subtitle: "Fracture in lower leg bone",
         image:
           "https://res.cloudinary.com/dk2novgh2/image/upload/v1786176838/WhatsApp_Image_2026-08-08_at_13.33.46_hmh6f4.jpg",
         wireframe:
           "https://res.cloudinary.com/dk2novgh2/image/upload/v1774185705/thighwireframe_yqw3tz.jpg",
         category: "Fractures",
-        location: "Thigh Bone",
-        type: "Femoral Fracture",
+        location: "Shin Bone (Tibia)",
+        type: "Tibial Fracture",
         description:
-          "A femur fracture is a break in the thigh bone, often caused by high-impact trauma.",
+          "A Tibial Fracture is a break in the shin bone, which is the main weight-bearing bone of the lower leg. It can result from falls, sports injuries, or high-impact trauma and can be diagnosed through X-rays and advanced imaging techniques.",
         prevention:
-          "Maintain bone density with calcium. Avoid high-risk activities.",
-        tips: "Do not move the patient. Call emergency services immediately.",
+          "Use appropriate protective equipment during sports. Strengthen leg muscles and maintain good bone health. Wear proper footwear and take precautions to prevent falls and high-impact injuries.",
+        tips:
+          "Do not put weight on the injured leg. Keep the leg immobilized and apply ice to reduce swelling. Seek immediate medical attention, especially if there is severe pain, deformity, or difficulty moving the leg.",
       },
     ],
   },
@@ -314,13 +318,32 @@ const DISEASE_SECTIONS = [
         title: "Heart",
         subtitle: "Human Heart",
         image: "https://res.cloudinary.com/dk2novgh2/image/upload/v1786175476/WhatsApp_Image_2026-08-08_at_13.20.20_psjddd.jpg",
+        wireframe: "https://res.cloudinary.com/dk2novgh2/image/upload/v1786190762/WhatsApp_Image_2026-08-08_at_5.33.42_PM_ya2m5i.jpg",
+        category: "Cardiovascular Conditions",
+        location: "Coronary Arteries",
+        type: "Coronary Artery Disease",
+        description:
+          "Coronary Artery Disease occurs when plaque builds up inside the coronary arteries, reducing blood flow to the heart muscle. It may cause chest discomfort, shortness of breath, or other cardiac symptoms.",
+        prevention:
+          "Maintain a healthy diet and exercise regularly. Avoid smoking. Control blood pressure, cholesterol, blood sugar, and other cardiovascular risk factors.",
+        tips: "Medical evaluation may include an ECG, blood tests, stress testing, or coronary imaging. Seek emergency care for severe or persistent chest pain.",
       },
 
       {
-        id: "brain",
-        title: "Brain",
-        subtitle: "Human Brain",
-        image: "https://res.cloudinary.com/dk2novgh2/image/upload/v1786175476/WhatsApp_Image_2026-08-08_at_13.20.20_1_mayjvu.jpg",
+        id: "kidney",
+        title: "Kidney",
+        subtitle: "Human Kidney",
+        image: "https://res.cloudinary.com/dk2novgh2/image/upload/v1786191265/WhatsApp_Image_2026-08-08_at_5.43.55_PM_oreght.jpg",
+        wireframe: "https://res.cloudinary.com/dk2novgh2/image/upload/v1786190763/WhatsApp_Image_2026-08-08_at_5.33.41_PM_zobdyg.jpg",
+        category: "Kidney Conditions",
+        location: "Kidney",
+        type: "Small Renal Calculus (Kidney Stone)",
+        description:
+          "A small renal calculus is a solid mineral deposit that forms inside the kidney. It may cause pain, blood in the urine, or urinary discomfort and can be identified through ultrasound or CT imaging.",
+        prevention:
+          "Drink adequate water. Limit excessive salt intake. Maintain a balanced diet and follow medical advice if prone to recurrent kidney stones.",
+        tips: "Stay hydrated unless medically restricted. Seek medical attention if severe pain, fever, vomiting, or difficulty urinating occurs.",
+
       },
 
       {
@@ -328,6 +351,15 @@ const DISEASE_SECTIONS = [
         title: "Lungs",
         subtitle: "Respiratory Organ",
         image: "https://res.cloudinary.com/dk2novgh2/image/upload/v1786175476/WhatsApp_Image_2026-08-08_at_13.20.21_ywtahi.jpg",
+        wireframe: "https://res.cloudinary.com/dk2novgh2/image/upload/v1786191035/WhatsApp_Image_2026-08-08_at_5.33.42_PM_2_thcbpo.jpg",
+        category: "Lung Conditions",
+        location: "Lung",
+        type: "Pulmonary Tumor",
+        description:
+          "A pulmonary tumor is an abnormal growth of cells within the lung. A light yellowish or irregular mass may represent different types of lesions and requires imaging and pathological evaluation for an accurate diagnosis.",
+        prevention:
+          "Avoid smoking and secondhand smoke. Reduce exposure to occupational or environmental lung hazards. Maintain regular health checkups when risk factors are present.",
+        tips: "Chest imaging such as CT may help evaluate the lesion. A biopsy may be required to determine whether the growth is benign or malignant.",
       },
 
       {
@@ -335,6 +367,15 @@ const DISEASE_SECTIONS = [
         title: "Liver",
         subtitle: "Digestive Organ",
         image: "https://res.cloudinary.com/dk2novgh2/image/upload/v1786175476/WhatsApp_Image_2026-08-08_at_13.20.20_2_ojqhwc.jpg",
+        wireframe: "https://res.cloudinary.com/dk2novgh2/image/upload/v1786190762/WhatsApp_Image_2026-08-08_at_5.33.43_PM_hiqjkg.jpg",
+        category: "Liver Conditions",
+        location: "Liver",
+        type: "Hepatic Tumor",
+        description:
+          "A hepatic tumor is an abnormal growth within the liver. Yellowish-tan clusters or irregular growths may represent various liver lesions and cannot be definitively classified by appearance alone.",
+        prevention:
+          "Avoid excessive alcohol consumption. Maintain a healthy weight and reduce the risk of viral hepatitis through appropriate vaccination and preventive measures.",
+        tips: "Ultrasound, CT, or MRI can help evaluate liver lesions. Further blood tests or biopsy may be required depending on the findings.",
       },
     ],
   },
@@ -370,13 +411,13 @@ export default function HomeScreen() {
 
   const displaySections = search
     ? DISEASE_SECTIONS.map((s) => ({
-        ...s,
-        items: s.items.filter(
-          (i) =>
-            i.title.toLowerCase().includes(search.toLowerCase()) ||
-            i.subtitle.toLowerCase().includes(search.toLowerCase()),
-        ),
-      })).filter((s) => s.items.length > 0)
+      ...s,
+      items: s.items.filter(
+        (i) =>
+          i.title.toLowerCase().includes(search.toLowerCase()) ||
+          i.subtitle.toLowerCase().includes(search.toLowerCase()),
+      ),
+    })).filter((s) => s.items.length > 0)
     : filteredSections;
 
   const initials = (doctor?.name || "DR")
@@ -395,11 +436,11 @@ export default function HomeScreen() {
   return (
     <SafeAreaView style={styles.safe}>
       <Modal
-  visible={menuVisible}
-  transparent
-  animationType="slide"
-  statusBarTranslucent
-></Modal>
+        visible={menuVisible}
+        transparent
+        animationType="slide"
+        statusBarTranslucent
+      ></Modal>
       <StatusBar
         barStyle="dark-content"
         backgroundColor={COLORS.primaryLight}
@@ -434,10 +475,10 @@ export default function HomeScreen() {
           >
             <Feather name="menu" size={22} color={COLORS.primary} />
           </TouchableOpacity>
-        <TouchableOpacity
-  style={styles.avatarBtn}
-  onPress={() => router.push("/(tabs)/profile")}
->
+          <TouchableOpacity
+            style={styles.avatarBtn}
+            onPress={() => router.push("/(tabs)/profile")}
+          >
             {doctor?.profilePhoto ? (
               <Image
                 source={{ uri: doctor.profilePhoto }}
@@ -462,19 +503,19 @@ export default function HomeScreen() {
             >
               {/* Drawer Header */}
               <View style={styles.drawerHeader}>
-         <View style={styles.drawerHeaderLeft}>
-  <View style={styles.drawerLogoContainer}>
-    <Image
-      source={{
-        uri: "https://res.cloudinary.com/dk2novgh2/image/upload/v1780560468/logo_xoaxud-removebg-preview_yby4yt.png",
-      }}
-      style={styles.drawerLogo}
-      resizeMode="contain"
-    />
-  </View>
+                <View style={styles.drawerHeaderLeft}>
+                  <View style={styles.drawerLogoContainer}>
+                    <Image
+                      source={{
+                        uri: "https://res.cloudinary.com/dk2novgh2/image/upload/v1780560468/logo_xoaxud-removebg-preview_yby4yt.png",
+                      }}
+                      style={styles.drawerLogo}
+                      resizeMode="contain"
+                    />
+                  </View>
 
-  <Text style={styles.drawerTitle}>AAkriti</Text>
-</View>
+                  <Text style={styles.drawerTitle}>AAkriti</Text>
+                </View>
                 <TouchableOpacity
                   onPress={() => setMenuVisible(false)}
                   style={styles.drawerClose}
@@ -484,30 +525,30 @@ export default function HomeScreen() {
               </View>
 
               {/* Doctor Info */}
-       <View style={styles.profileCard}>
-  <Image
-    source={{ uri: doctor.profilePhoto }}
-    style={styles.drawerAvatar}
-  />
+              <View style={styles.profileCard}>
+                <Image
+                  source={{ uri: doctor.profilePhoto }}
+                  style={styles.drawerAvatar}
+                />
 
-  <View style={{ flex: 1, marginLeft: 12 }}>
-    <Text
-      style={styles.drawerUserName}
-      numberOfLines={1}
-      ellipsizeMode="tail"
-    >
-      DR. {doctor?.name || "Doctor"}
-    </Text>
+                <View style={{ flex: 1, marginLeft: 12 }}>
+                  <Text
+                    style={styles.drawerUserName}
+                    numberOfLines={1}
+                    ellipsizeMode="tail"
+                  >
+                    DR. {doctor?.name || "Doctor"}
+                  </Text>
 
-    <Text
-      style={styles.drawerUserSpec}
-      numberOfLines={1}
-      ellipsizeMode="tail"
-    >
-      {doctor?.speciality || "Specialist"}
-    </Text>
-  </View>
-</View>
+                  <Text
+                    style={styles.drawerUserSpec}
+                    numberOfLines={1}
+                    ellipsizeMode="tail"
+                  >
+                    {doctor?.speciality || "Specialist"}
+                  </Text>
+                </View>
+              </View>
               <View style={styles.drawerDivider} />
 
               {/* Menu Items */}
@@ -880,24 +921,24 @@ export default function HomeScreen() {
       </ScrollView>
       {/* scanner */}
 
-    <View
-  style={{
-    position: "absolute",
-    right: 10,
-    bottom: 20,
-  }}
->
-  <TouchableOpacity
-    style={styles.scannerFab}
-    onPress={() => router.push("/scanner")}
-  >
-    <MaterialCommunityIcons
-      name="line-scan"
-      size={28}
-      color="#fff"
-    />
-  </TouchableOpacity>
-</View>
+      <View
+        style={{
+          position: "absolute",
+          right: 10,
+          bottom: 20,
+        }}
+      >
+        <TouchableOpacity
+          style={styles.scannerFab}
+          onPress={() => router.push("/scanner")}
+        >
+          <MaterialCommunityIcons
+            name="line-scan"
+            size={28}
+            color="#fff"
+          />
+        </TouchableOpacity>
+      </View>
     </SafeAreaView>
   );
 }
@@ -921,24 +962,24 @@ const styles = StyleSheet.create({
     marginTop: 2,
   },
 
-safe: {
-  flex: 1,
-  backgroundColor: "#F8FAFC",
-},
-header: {
-  flexDirection: "row",
-  justifyContent: "space-between",
-  alignItems: "center",
+  safe: {
+    flex: 1,
+    backgroundColor: "#F8FAFC",
+  },
+  header: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
 
-  paddingHorizontal: 24,
-  paddingTop: 45,
-  paddingBottom: 15,
+    paddingHorizontal: 24,
+    paddingTop: 45,
+    paddingBottom: 15,
 
-  backgroundColor: "#FFFFFF",
+    backgroundColor: "#FFFFFF",
 
-  borderBottomWidth: 1,
-  borderBottomColor: "#F1F5F9",
-},
+    borderBottomWidth: 1,
+    borderBottomColor: "#F1F5F9",
+  },
   headerLeft: {
     flexDirection: "row",
     alignItems: "center",
@@ -1041,89 +1082,89 @@ header: {
     alignItems: "center",
   },
   avatarText: { color: "#fff", fontSize: 15, fontWeight: "bold" },
-drawerOverlay:{
-  flex:1,
-  backgroundColor:"rgba(15,23,42,0.45)",
-  flexDirection:"row",
-  justifyContent:"flex-end",
-},
-drawer:{
-  width:"80%",
-  height:"100%",
-  backgroundColor:"#FFFFFF",
-},
- drawerHeader:{
-  flexDirection:"row",
-  justifyContent:"space-between",
-  alignItems:"center",
-
-  paddingHorizontal:24,
-  paddingTop:24,
-  paddingBottom:20,
-
-  backgroundColor:"#FFFFFF",
-
-  borderBottomWidth:1,
-  borderBottomColor:"#F1F5F9",
-},
-drawerLogoContainer: {
-  width: 55,
-  height: 55,
-  borderRadius: 18,
-
-  backgroundColor: "#FFFFFF",
-
-  borderWidth: 1,
-  borderColor: "#E2E8F0",
-
-  justifyContent: "center",
-  alignItems: "center",
-
-  shadowColor: "#0F172A",
-  shadowOffset: {
-    width: 0,
-    height: 4,
+  drawerOverlay: {
+    flex: 1,
+    backgroundColor: "rgba(15,23,42,0.45)",
+    flexDirection: "row",
+    justifyContent: "flex-end",
   },
-  shadowOpacity: 0.08,
-  shadowRadius: 10,
+  drawer: {
+    width: "80%",
+    height: "100%",
+    backgroundColor: "#FFFFFF",
+  },
+  drawerHeader: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
 
-  elevation: 6,
-},
+    paddingHorizontal: 24,
+    paddingTop: 24,
+    paddingBottom: 20,
 
-drawerLogo: {
-  width: 50,
-  height: 50,
-},
+    backgroundColor: "#FFFFFF",
 
-drawerHeaderLeft:{
-  flexDirection:"row",
-  alignItems:"center",
-  gap:12,
-},
-drawerTitle: {
-  fontSize: 26,
-  fontWeight: "800",
-  color: COLORS.primary,
-  letterSpacing: 0.2,
-  marginLeft: -3,
-},
-drawerUser:{
- flexDirection:"row",
- alignItems:"center",
+    borderBottomWidth: 1,
+    borderBottomColor: "#F1F5F9",
+  },
+  drawerLogoContainer: {
+    width: 55,
+    height: 55,
+    borderRadius: 18,
 
- paddingHorizontal:24,
- paddingVertical:20,
-},
-drawerAvatar:{
-  width:60,
-  height:60,
-  borderRadius:30,
+    backgroundColor: "#FFFFFF",
 
-  marginRight:14,
+    borderWidth: 1,
+    borderColor: "#E2E8F0",
 
-  borderWidth:2,
-  borderColor:"#DCFCE7",
-},
+    justifyContent: "center",
+    alignItems: "center",
+
+    shadowColor: "#0F172A",
+    shadowOffset: {
+      width: 0,
+      height: 4,
+    },
+    shadowOpacity: 0.08,
+    shadowRadius: 10,
+
+    elevation: 6,
+  },
+
+  drawerLogo: {
+    width: 50,
+    height: 50,
+  },
+
+  drawerHeaderLeft: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 12,
+  },
+  drawerTitle: {
+    fontSize: 26,
+    fontWeight: "800",
+    color: COLORS.primary,
+    letterSpacing: 0.2,
+    marginLeft: -3,
+  },
+  drawerUser: {
+    flexDirection: "row",
+    alignItems: "center",
+
+    paddingHorizontal: 24,
+    paddingVertical: 20,
+  },
+  drawerAvatar: {
+    width: 60,
+    height: 60,
+    borderRadius: 30,
+
+    marginRight: 14,
+
+    borderWidth: 2,
+    borderColor: "#DCFCE7",
+  },
   drawerAvatarFallback: {
     width: 56,
     height: 56,
@@ -1132,104 +1173,104 @@ drawerAvatar:{
     justifyContent: "center",
     alignItems: "center",
   },
-drawerClose:{
-  width:40,
-  height:40,
-  borderRadius:20,
-  backgroundColor:"#F8FAFC",
+  drawerClose: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    backgroundColor: "#F8FAFC",
 
-  justifyContent:"center",
-  alignItems:"center",
-},
+    justifyContent: "center",
+    alignItems: "center",
+  },
   drawerAvatarIcon: { fontSize: 28 },
-drawerUserName:{
-  fontSize:20,
-  fontWeight:"800",
-  color:"#0F172A",
+  drawerUserName: {
+    fontSize: 20,
+    fontWeight: "800",
+    color: "#0F172A",
 
-  flexShrink:1,
-  width:"100%",
-},
-profileCard:{
-  flexDirection:"row",
-  alignItems:"center",
+    flexShrink: 1,
+    width: "100%",
+  },
+  profileCard: {
+    flexDirection: "row",
+    alignItems: "center",
 
-  marginHorizontal:20,
-  marginTop:20,
-  padding:16,
+    marginHorizontal: 20,
+    marginTop: 20,
+    padding: 16,
 
-  borderRadius:18,
-  backgroundColor:"#FFFFFF",
+    borderRadius: 18,
+    backgroundColor: "#FFFFFF",
 
-  borderWidth:1,
-  borderColor:"#E2E8F0",
+    borderWidth: 1,
+    borderColor: "#E2E8F0",
 
-  overflow:"hidden",   // add this
-},
-drawerUserSpec:{
-  fontSize:14,
-  color:"#16A34A",
-  marginTop:4,
-},
-drawerDivider:{
-  height:1,
+    overflow: "hidden",   // add this
+  },
+  drawerUserSpec: {
+    fontSize: 14,
+    color: "#16A34A",
+    marginTop: 4,
+  },
+  drawerDivider: {
+    height: 1,
 
-  backgroundColor:"#E2E8F0",
+    backgroundColor: "#E2E8F0",
 
-  marginHorizontal:20,
+    marginHorizontal: 20,
 
-  marginVertical:18,
-},
-drawerItem:{
-  flexDirection:"row",
-  alignItems:"center",
+    marginVertical: 18,
+  },
+  drawerItem: {
+    flexDirection: "row",
+    alignItems: "center",
 
-  marginHorizontal:12,
-  marginVertical:3,
+    marginHorizontal: 12,
+    marginVertical: 3,
 
-  paddingVertical:14,
-  paddingHorizontal:16,
+    paddingVertical: 14,
+    paddingHorizontal: 16,
 
-  borderRadius:14,
-},
-drawerItemIcon:{
-  width:32,
-  alignItems:"center",
-  marginRight:10,
-},
-drawerItemText:{
-  fontSize:15,
+    borderRadius: 14,
+  },
+  drawerItemIcon: {
+    width: 32,
+    alignItems: "center",
+    marginRight: 10,
+  },
+  drawerItemText: {
+    fontSize: 15,
 
-  fontWeight:"600",
+    fontWeight: "600",
 
-  color:"#1E293B",
-},
-drawerLogout:{
-  flexDirection:"row",
-  alignItems:"center",
-  justifyContent:"center",
+    color: "#1E293B",
+  },
+  drawerLogout: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
 
-  marginHorizontal:20,
-  marginTop:25,
+    marginHorizontal: 20,
+    marginTop: 25,
 
-  height:52,
+    height: 52,
 
-  borderRadius:14,
+    borderRadius: 14,
 
-  backgroundColor:"#EF4444",
-},
-drawerLogoutIcon: {
+    backgroundColor: "#EF4444",
+  },
+  drawerLogoutIcon: {
     fontSize: 22,
     width: 28,
     textAlign: "center",
     color: "#EF4444",
   },
-drawerLogoutText:{
-  color:"#FFFFFF",
-  fontSize:15,
-  fontWeight:"700",
-  marginLeft:8,
-},
+  drawerLogoutText: {
+    color: "#FFFFFF",
+    fontSize: 15,
+    fontWeight: "700",
+    marginLeft: 8,
+  },
   langOverlay: {
     flex: 1,
     backgroundColor: "rgba(0,0,0,0.4)",
@@ -1272,53 +1313,53 @@ drawerLogoutText:{
     backgroundColor: "rgba(255,255,255,0.15)",
   },
   tryBtnText: { color: "#fff", fontSize: 13, fontWeight: "700" },
-dots: {
-  flexDirection: "row",
-  justifyContent: "center",
-  alignItems: "center",
+  dots: {
+    flexDirection: "row",
+    justifyContent: "center",
+    alignItems: "center",
 
-  paddingTop: 10,
-  paddingBottom: 6,
+    paddingTop: 10,
+    paddingBottom: 6,
 
-  gap: 6,
+    gap: 6,
 
-  backgroundColor: "#F8FAFC",
-},
-dot: {
-  width: 7,
-  height: 7,
-  borderRadius: 10,
+    backgroundColor: "#F8FAFC",
+  },
+  dot: {
+    width: 7,
+    height: 7,
+    borderRadius: 10,
 
-  backgroundColor: "#CBD5E1",
-},
+    backgroundColor: "#CBD5E1",
+  },
 
-dotActive: {
-  width: 22,
-  height: 7,
+  dotActive: {
+    width: 22,
+    height: 7,
 
-  borderRadius: 10,
+    borderRadius: 10,
 
-  backgroundColor: COLORS.primary,
-},
+    backgroundColor: COLORS.primary,
+  },
 
-scanTab: {
-  width: 135,
-  height: 110,
+  scanTab: {
+    width: 135,
+    height: 110,
 
-  marginRight: 12,
+    marginRight: 12,
 
-  borderRadius: 20,
+    borderRadius: 20,
 
-  paddingHorizontal: 14,
-  paddingVertical: 14,
+    paddingHorizontal: 14,
+    paddingVertical: 14,
 
-  justifyContent: "space-between",
+    justifyContent: "space-between",
 
-  borderWidth: 1,
-  borderColor: "rgba(255,255,255,0.15)",
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.15)",
 
-  elevation: 0,
-},
+    elevation: 0,
+  },
   scanTabIcon: { fontSize: 18, color: "#fff" },
   scanTabText: { fontSize: 15, fontWeight: "700", color: "#fff" },
   filterPill: {
@@ -1330,23 +1371,23 @@ scanTab: {
   filterPillActive: { backgroundColor: COLORS.primary },
   filterText: { fontSize: 13, color: "#555", fontWeight: "600" },
   filterTextActive: { color: "#fff" },
-searchRow: {
-  flexDirection: "row",
-  alignItems: "center",
+  searchRow: {
+    flexDirection: "row",
+    alignItems: "center",
 
-  backgroundColor: "#FFFFFF",
+    backgroundColor: "#FFFFFF",
 
-  marginHorizontal: 16,
-  marginTop: 2,
+    marginHorizontal: 16,
+    marginTop: 2,
 
-  paddingHorizontal: 16,
-  height: 54,
+    paddingHorizontal: 16,
+    height: 54,
 
-  borderRadius: 16,
+    borderRadius: 16,
 
-  borderWidth: 1,
-  borderColor: "#EEF2F7",
-},
+    borderWidth: 1,
+    borderColor: "#EEF2F7",
+  },
   searchInput: { flex: 1, paddingVertical: 12, fontSize: 14, color: "#222" },
   section: { marginTop: 20 },
   sectionHeader: {
@@ -1386,23 +1427,23 @@ searchRow: {
     fontWeight: "700",
     marginTop: 8,
   },
-bannerContainer: {
-  width: width - 24,
-  height: 260,
+  bannerContainer: {
+    width: width - 24,
+    height: 260,
 
-  marginHorizontal: 12,
-  marginTop: 16,
+    marginHorizontal: 12,
+    marginTop: 16,
 
-  borderRadius: 24,
-  overflow: "hidden",
+    borderRadius: 24,
+    overflow: "hidden",
 
-  backgroundColor: "#FFFFFF",
+    backgroundColor: "#FFFFFF",
 
-  borderWidth: 1,
-  borderColor: "#EEF2F7",
+    borderWidth: 1,
+    borderColor: "#EEF2F7",
 
-  elevation: 0,
-},
+    elevation: 0,
+  },
   bannerDarkOverlay: {
     ...StyleSheet.absoluteFillObject,
     backgroundColor: "rgba(0,0,0,0.25)",
@@ -1455,29 +1496,29 @@ bannerContainer: {
     fontWeight: "500",
   },
 
-filterChip: {
-  flexDirection: "row",
-  alignItems: "center",
+  filterChip: {
+    flexDirection: "row",
+    alignItems: "center",
 
-  paddingHorizontal: 18,
-  paddingVertical: 12,
+    paddingHorizontal: 18,
+    paddingVertical: 12,
 
-  marginRight: 10,
+    marginRight: 10,
 
-  borderRadius: 16,
+    borderRadius: 16,
 
-  backgroundColor: "#FFFFFF",
+    backgroundColor: "#FFFFFF",
 
-  borderWidth: 1,
-  borderColor: "#EEF2F7",
-},
+    borderWidth: 1,
+    borderColor: "#EEF2F7",
+  },
 
-filterChipActive: {
-  backgroundColor: COLORS.primary,
-  borderColor: COLORS.primary,
+  filterChipActive: {
+    backgroundColor: COLORS.primary,
+    borderColor: COLORS.primary,
 
-  transform: [{ scale: 1.02 }],
-},
+    transform: [{ scale: 1.02 }],
+  },
 
   filterIcon: {
     fontSize: 14,
@@ -1498,18 +1539,18 @@ filterChipActive: {
     color: "#fff",
   },
 
-diseaseCard: {
-  width: 180,
+  diseaseCard: {
+    width: 180,
 
-  marginRight: 12,
+    marginRight: 12,
 
-  backgroundColor: "#FFFFFF",
+    backgroundColor: "#FFFFFF",
 
-  borderRadius: 18,
+    borderRadius: 18,
 
-  overflow: "hidden",
+    overflow: "hidden",
 
-  borderWidth: 1,
-  borderColor: "#EEF2F7",
-},
+    borderWidth: 1,
+    borderColor: "#EEF2F7",
+  },
 });

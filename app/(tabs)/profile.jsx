@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import {
   Ionicons,
   MaterialCommunityIcons,
@@ -29,10 +29,7 @@ export default function ProfileScreen() {
   const [menuVisible, setMenuVisible] = useState(false);
   const [langVisible, setLangVisible] = useState(false);
 
-  // ✅ updateDoctor add kiya
-  const [fullName, setFullName] = useState(
-  doctor?.name || ""
-);
+  // ✅ doctor pehle nikala — ab kahin bhi neeche use karne mein dikkat nahi
   const { doctor, logout, setDoctor, updateDoctor } = useAuth();
   const router = useRouter();
   const { t, i18n } = useTranslation();
@@ -41,6 +38,16 @@ export default function ProfileScreen() {
   const [note, setNote] = useState("Neuroscience Note");
   const [dashboardMode, setDashboardMode] = useState("mostViewed");
   const [notificationsOn, setNotificationsOn] = useState(true);
+
+  // ✅ fullName ab doctor ke baad safely initialize hota hai
+  const [fullName, setFullName] = useState(doctor?.name || "");
+
+  // ✅ jab bhi doctor context update ho (login/photo update/name update), fullName sync karo
+  useEffect(() => {
+    if (doctor?.name) {
+      setFullName(doctor.name);
+    }
+  }, [doctor?.name]);
 
   const handleLogout = () => {
     Alert.alert("Logout", "Are you sure you want to logout?", [
@@ -56,7 +63,7 @@ export default function ProfileScreen() {
     ]);
   };
 
-  // ✅ Fixed: updateDoctor use kiya — AsyncStorage + state dono save hoga
+  // ✅ updateDoctor use kiya — AsyncStorage + state dono save hoga
   const handlePhotoChange = async () => {
     const { status } = await ImagePicker.requestMediaLibraryPermissionsAsync();
     if (status !== "granted") {
@@ -69,11 +76,16 @@ export default function ProfileScreen() {
     });
     if (!result.canceled) {
       try {
+        const uri = result.assets[0].uri;
+        const filename = uri.split("/").pop();
+        const match = /\.(\w+)$/.exec(filename);
+        const type = match ? `image/${match[1]}` : "image/jpeg";
+
         const formData = new FormData();
         formData.append("photo", {
-          uri: result.assets[0].uri,
-          name: "photo.jpg",
-          type: "image/jpeg",
+          uri,
+          name: filename,
+          type,
         });
         const res = await api.put("/doctor/profile/photo", formData, {
           headers: { "Content-Type": "multipart/form-data" },
@@ -825,12 +837,6 @@ drawerOverlay:{
   flexDirection:"row",
   justifyContent:"flex-end",
 },
-drawerOverlay:{
-  flex:1,
-  backgroundColor:"rgba(15,23,42,0.45)",
-  flexDirection:"row",
-  justifyContent:"flex-end",
-},
 drawer:{
   width:"80%",
   height:"100%",
@@ -948,7 +954,7 @@ profileCard:{
   borderWidth:1,
   borderColor:"#E2E8F0",
 
-  overflow:"hidden",   // add this
+  overflow:"hidden",
 },
 drawerUserSpec:{
   fontSize:14,
@@ -1216,13 +1222,6 @@ actionText: {
 },
   avatarWrap: { position: "relative", marginBottom: 14 },
   avatar: { width: 90, height: 90, borderRadius: 45, borderWidth: 3, borderColor: COLORS.primary },
-  avatarFallback: {
-    width: 90, height: 90, borderRadius: 45,
-    backgroundColor: COLORS.primary,
-    justifyContent: "center", alignItems: "center",
-    borderWidth: 3, borderColor: COLORS.primaryDark,
-  },
-  avatarText: { color: "#fff", fontSize: 28, fontWeight: "bold" },
   editBadge: {
     position: "absolute", bottom: 0, right: 0,
     backgroundColor: COLORS.primary,
@@ -1267,14 +1266,6 @@ actionText: {
   toggleActive: { backgroundColor: COLORS.primary },
   toggleText: { fontSize: 11, color: "#555", fontWeight: "600" },
   dashSub: { fontSize: 12, color: "#999", marginBottom: 12 },
-  statsRow: { flexDirection: "row", gap: 10, marginBottom: 8 },
-  statCard: {
-    flex: 1, backgroundColor: "#f8f8f8", borderRadius: 12,
-    padding: 12, alignItems: "center",
-    borderWidth: 1, borderColor: "#eee",
-  },
-  statValue: { fontSize: 16, fontWeight: "bold", color: COLORS.primary },
-  statLabel: { fontSize: 11, color: "#777", marginTop: 2 },
 
   logoutBtn: {
     marginHorizontal: 16, marginBottom: 12,

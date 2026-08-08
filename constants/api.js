@@ -1,5 +1,5 @@
 export const BASE_URL =
-  'https://jordy-unrailroaded-overboastfully.ngrok-free.dev';
+  'https://wrongful-projector-seltzer.ngrok-free.dev';
 
 import axios from 'axios';
 import AsyncStorage from '@react-native-async-storage/async-storage';
